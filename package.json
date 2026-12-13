@@ -1,0 +1,19 @@
+{
+  "name": "ibrahim-mustafa-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "node build.mjs",
+    "build:site": "node build.mjs --site-only",
+    "check": "npm run build && npm test && node qa/navigation.mjs && node qa/opening.mjs && node qa/work-reveal.mjs && npm run test:offline",
+    "preview": "vite dist --host 127.0.0.1",
+    "test": "node qa/verify.mjs",
+    "test:offline": "node qa/portable.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "vite": "^7.3.8"
+  }
+}

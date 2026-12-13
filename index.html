@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7ee">
+  <meta name="description" content="Ibrahim Mustafa, AI product engineer and founder of Replofy in Cairo. Explore AI agents, workspaces, Arabic reporting and open-source tools.">
+  <title>Ibrahim Mustafa — AI Product Engineer &amp; Founder</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/portrait.webp" as="image">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./chapters.css">
+  <link rel="stylesheet" href="./navigation.css">
+  <script defer src="./projects.js"></script>
+  <script defer src="./main.js"></script>
+</head>
+<body>
+  <script>
+    // Set the print state before the browser parses any visible content.
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      if (document.body.dataset.project || location.hash.startsWith('#work/') || location.hash === '#work') {
+        document.documentElement.dataset.turn = 'ready';
+      } else if (!location.hash || location.hash === '#home') {
+        document.documentElement.classList.add('printing');
+      }
+    }
+  </script>
+  <a href="#work" class="skip">Skip to projects</a>
+  <svg class="definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="gold-ink" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values="1 0 0 0 0  .66 .34 0 0 0  0 0 1 0 0  0 0 0 1 0"/>
+      </filter>
+      <symbol id="mark" viewBox="0 0 77 40">
+        <path fill="currentColor" d="M7.6 3h10.8l-7.1 34H.5zm15 0h11.8l4.2 17L50.2 3h12.2l-7.2 34H44.8l3.6-16.8-11.1 15.6h-4.4L28.5 20l-3.6 17h-9.4z"/>
+        <path class="accent" fill="var(--print-star, currentColor)" d="M69 0c.9 5.9 1.8 6.9 8 8-6.2 1.1-7.1 2.1-8 8-1-5.9-1.9-6.9-8-8 6.1-1.1 7-2.1 8-8"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" fill="none"/></symbol>
+      <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="1.85"/></symbol>
+      <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" fill="none"/></symbol>
+      <symbol id="globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.45"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.7" ry="10"/><path d="M2 12h20M4 6.1q8 3 16 0M4 17.9q8-3 16 0"/></g></symbol>
+      <symbol id="spark" viewBox="0 0 40 40"><path fill="currentColor" d="M20 0C22 16 24 18 40 20 24 22 22 24 20 40 18 24 16 22 0 20 16 18 18 16 20 0Z"/></symbol>
+      <symbol id="asterisk" viewBox="0 0 24 24">
+        <path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6m0-15.6L4.2 19.8" fill="none" stroke="currentColor" stroke-width="3"/>
+      </symbol>
+      <symbol id="flip" viewBox="0 0 24 24">
+        <g stroke="currentColor" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5a9.3 9.3 0 0 1 16.5-3L21 9m0-5v5h-5M21 14.5a9.3 9.3 0 0 1-16.5 3L3 15m0 5v-5h5"/></g>
+      </symbol>
+      <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 6 0 0 1 16 0v2"/></symbol>
+      <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 11h18M7 15h3m3 0h3"/></symbol>
+      <symbol id="chat" viewBox="0 0 24 24"><path d="M21 13a4 4 0 0 1-4 4H9l-6 5V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4zM7 8h10M7 12h6"/></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+      <symbol id="helmet" viewBox="0 0 110 92">
+        <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4">
+          <path fill="var(--accent)" d="M8 55C2 30 20 6 47 5c27-1 42 11 48 32l5 24 3 14-32 11-18-9-31-3-9-6Z"/>
+          <path fill="currentColor" d="m52 35 42-5 5 22-37 3-13-11q-4-5 3-9Zm-36 24 36 11 18 11 31-9 2 4-34 11-17-9-33-4-5-8z"/>
+          <path fill="none" d="M12 44 27 27l12 1 13-13 24-2M21 54l12 5 6 9M85 66l13-4M42 69l7-9M14 50l16-15h8"/>
+          <path stroke="white" d="m72 37-8 10m18-11-7 9"/><circle cx="53" cy="42" r="6" fill="var(--ink)"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+  <div class="cover-print" aria-hidden="true"><div class="ink-sheet"></div><div class="yellow-sheet"><svg><use href="#mark"/></svg></div></div>
+  <div class="work-curtain" aria-hidden="true">
+    <div class="work-ticket">
+      <div class="ticket-wing">
+        <div class="ticket-face">
+          <div class="ticket-top"><svg viewBox="0 0 77 40"><use href="#mark"/></svg><span></span></div>
+          <div class="ticket-name"></div>
+          <svg class="ticket-rays" viewBox="0 0 90 85"><path d="M5 52q22-1 44 14M31 12l30 36M75 4l6 28"/></svg>
+        </div>
+      </div>
+      <div class="ticket-wing">
+        <div class="ticket-stub">
+          <span>Project</span><strong></strong><i></i>
+          <svg class="ticket-stars" viewBox="0 0 106 96"><path d="M43 17Q41 48 13 56Q43 59 47 89Q48 57 73 52Q47 48 43 17ZM83 5Q82 20 68 25Q81 25 85 42Q86 27 100 22Q86 20 83 5Z"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a class="brand" aria-label="Ibrahim Mustafa, home" href="#home"><svg aria-hidden="true"><use href="#mark"/></svg></a>
+      <button type="button" class="menu-button" aria-controls="menu" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="menu-verb"><span>Menu</span><span>Close</span></span>
+        <span class="menu-location">Home</span>
+      </button>
+      <div class="menu-sheet" id="menu" inert>
+        <div class="wrap menu-content">
+          <div class="menu-spread">
+            <nav aria-label="Main">
+              <a href="#home" aria-current="location"><span>Home</span></a>
+              <a href="#work"><span>Work</span></a>
+              <a href="#about"><span>About</span></a>
+              <a href="#journey"><span>Journey</span></a>
+              <a href="#lab"><span>Lab</span></a>
+              <a href="#contact"><span>Contact</span></a>
+            </nav>
+            <div class="print-tray">
+              <button type="button" class="print-previous" aria-label="Previous chapter preview"><svg class="icon"><use href="#arrow"/></svg></button>
+              <a class="prints" href="#home" aria-label="Go to Home">
+                <figure data-print="home">
+                  <div class="print-art"><svg viewBox="0 0 80 74"><path d="M7 42q18 0 33 13M24 15l28 23M59 6l6 19"/></svg></div>
+                  <figcaption>Ibrahim Mustafa</figcaption>
+                </figure>
+                <figure data-print="work">
+                  <div class="print-art"></div>
+                  <figcaption>Meet the Pals</figcaption>
+                </figure>
+                <figure data-print="about">
+                  <div class="print-art"></div>
+                  <figcaption>Off the clock</figcaption>
+                </figure>
+                <figure data-print="journey">
+                  <div class="print-art">
+                    <svg viewBox="0 0 300 300">
+                      <path stroke-dasharray="7 9" d="M-10 243C190 282 314 102 240 54C164 13 177 117 244 106Q286 101 309 91M-8 52Q29 58 61 124"/>
+                      <use href="#helmet" x="32" y="62" width="224" height="188"/>
+                      <path d="m44 94-21-6m32-13L38 56m38 5-5-19m125 185 33 28 42-51"/>
+                    </svg>
+                  </div>
+                  <figcaption>It started with bikes</figcaption>
+                </figure>
+                <figure data-print="lab">
+                  <div class="print-art"><svg viewBox="0 0 48 48"></svg></div>
+                  <figcaption>Mate in one</figcaption>
+                </figure>
+                <figure data-print="contact">
+                  <div class="print-art"><svg viewBox="0 0 100 100"><path d="M15 18q4-1 6 3 1-4 6-5m4-6q3 0 5 2 1-3 4-3m31 14q4-2 7 2 2-4 6-4"/></svg></div>
+                  <figcaption>Cairo, Egypt</figcaption>
+                </figure>
+                <svg class="print-stars" viewBox="0 0 106 96">
+                  <path d="M43 17Q41 48 13 56Q43 59 47 89Q48 57 73 52Q47 48 43 17ZM83 5Q82 20 68 25Q81 25 85 42Q86 27 100 22Q86 20 83 5Z"/>
+                </svg>
+              </a>
+              <button type="button" class="print-next" aria-label="Next chapter preview"><svg class="icon"><use href="#arrow"/></svg></button>
+            </div>
+          </div>
+          <div class="menu-foot">
+            <a href="https://www.linkedin.com/in/ibrofk/" target="_blank" rel="noopener">LinkedIn <svg class="icon"><use href="#external"/></svg></a>
+            <a href="https://github.com/ibrofk" target="_blank" rel="noopener">GitHub <svg class="icon"><use href="#external"/></svg></a>
+            <a href="./assets/Ibrahim-Mustafa-CV.pdf" download>Download CV <svg class="icon"><use href="#download"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-actions"><button type="button" class="sound" aria-pressed="false"><span class="levels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Sound <span class="sound-state">off</span></button>
+      <a class="pill contact-link" href="#contact">Let’s talk <svg class="icon"><use href="#external"/></svg></a></div>
+    </div>
+  </header>
+
+  <main id="portfolio">
+    <section id="home" class="hero" aria-label="Introduction">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <div class="intro">
+            <svg class="wave" aria-hidden="true" viewBox="0 0 48 48">
+              <g stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                <path fill="var(--accent)" d="M12 30 4.8 19.8C2.5 16 6.4 13.3 9.2 16l7.8 9.1L7.7 10c-1.8-3.6 2.6-6.3 5.2-2.7l10.2 14L15.2 6.9c-2.1-4.1 2.7-6 5.1-2.2l9.1 14.4-5.5-10.6c-1.3-3.4 3-5 4.9-1.8l8.8 15.8-.5-6.2c-.1-5.2 5-5.7 5.5-1l1 11.3c1 9.3-6.8 17.7-16.5 17.2C20 43.6 15 38 12 30Z"/>
+                <path d="M37.6 22.5c-6.1-1-12 3-12 9.4M4 32c1.5 3.7 3.3 5.8 6.9 8.3m-8.2-2.5 2.6 3.5M34 3.4c2.9.7 5 2.6 6 5"/>
+              </g>
+            </svg>
+            <span>Hey, I’m <strong>Ibrahim Mustafa.</strong></span>
+          </div>
+          <h1><span>I build AI that</span> <span>gives teams</span> <span class="emphasis"><svg aria-hidden="true" viewBox="0 0 540 100" preserveAspectRatio="none"><path d="M5 15 163 4l-6 3 229-5-13 2 160 2-6 5 10 3-3 15 6 1-3 24-6 3 4 16-15 2 9 6-164 3 14 2-206 5-96 3-72 5 6-7-9 1 3-19-5-6 7-27-5-9 6-4z"/></svg><em>time back.</em></span></h1>
+          <p>I’m a product engineer and founder of <a href="https://www.replofy.co/" target="_blank" rel="noopener">Replofy</a>. I help support teams automate routine replies so they can give the hard questions their full attention.</p>
+          <div class="actions">
+            <a class="pill primary" href="#work">See my work <svg class="icon down"><use href="#arrow"/></svg></a>
+            <a class="text-link" href="./assets/Ibrahim-Mustafa-CV.pdf" download>Download CV <svg class="icon"><use href="#download"/></svg></a>
+          </div>
+          <div class="hero-base micro"><span class="timeplace"><svg class="icon"><use href="#globe"/></svg>Cairo, Egypt <span class="sep"></span> <time class="clock"></time></span><button class="replay" aria-label="Replay intro animation" title="Replay intro"><svg class="icon"><use href="#flip"/></svg></button></div>
+        </div>
+        <div class="art-space">
+          <button type="button" class="scene" aria-label="Flip between my portrait and the mechanical falcon" aria-pressed="false">
+            <span class="poster" aria-hidden="true">
+              <span class="halo"></span>
+              <span class="portrait"><img src="./assets/portrait.webp" width="1122" height="1402" alt="" fetchpriority="high"></span>
+              <span class="falcon"><img fetchpriority="low" src="./assets/horus.webp" width="1254" height="1254" alt=""></span>
+              <svg class="draw rays" viewBox="0 0 91 95">
+                <path d="M8 55Q26 53 50 69M32 16Q47 28 61 50M73 5Q75 18 75 35"/>
+              </svg>
+              <svg class="draw stars" viewBox="0 0 100 106">
+                <path d="M40 9Q39 42 10 50Q35 52 40 86Q43 55 68 49Q45 44 40 9ZM80 6Q77 21 66 24Q80 29 78 42Q79 30 94 25Q80 21 80 6Z"/>
+              </svg>
+              <span class="flip-label"><span class="front-tip">My alter ego</span><span class="back-tip">Back to me</span><svg class="draw loop" viewBox="0 0 80 42"><path d="M3 5C-1 31 48 44 46 23S10 38 73 28M61 19l13 9-8 11"/></svg><span class="turn"><svg class="icon"><use href="#flip"/></svg></span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="wrap chapter" aria-labelledby="work-heading">
+      <div class="chapter-line micro"><span>01 / Work</span><svg><use href="#spark"/></svg></div>
+      <div class="section-intro work-intro reveal">
+        <h2 id="work-heading">Selected <em>work.</em></h2>
+        <a href="#showcase" class="annotation">See the screens <svg class="draw" viewBox="0 0 88 48" aria-hidden="true"><path d="M3 5c16 8 53 7 42 24C34 48 27 5 81 39m-17 2 18-1-7-15"/></svg></a>
+      </div>
+      <div class="work-grid">
+        <a class="card reveal" href="#work/replofy" data-case="replofy">
+          <div class="card-copy">
+            <div class="micro">AI customer support</div>
+            <h3><img loading="lazy" class="replofy-wordmark" src="./assets/replofy-logo.png" alt="Replofy"></h3>
+            <p>AI drafts the reply. A teammate makes the call on refunds.</p>
+            <span class="read-link">Follow a refund <svg class="icon"><use href="#arrow"/></svg></span>
+          </div>
+          <div class="mini inbox" aria-hidden="true">
+            <div class="mini-sun"></div>
+            <div class="bubble ask">My order’s late. Can I get a refund?</div>
+            <div class="bubble answer"><strong><svg><use href="#spark"/></svg>Aura’s draft</strong>I’m sorry it’s late. I’ll ask a teammate to review your refund.</div>
+            <div class="tag"><svg><use href="#person"/></svg>Needs approval</div>
+          </div>
+        </a>
+        <a class="card reveal" href="#work/palspace" data-case="palspace">
+          <div class="card-copy">
+            <div class="micro">AI workspace</div>
+            <h3><img class="brand-symbol" src="./assets/palspace-mark.webp" alt="">Palspace</h3>
+            <p>An AI teammate turns project notes into a Monday brief of decisions waiting on you.</p>
+            <span class="read-link">Read the brief <svg class="icon"><use href="#arrow"/></svg></span>
+          </div>
+          <div class="mini planner" aria-hidden="true">
+            <div class="mini-sun"></div>
+            <div class="agenda sheet">
+              <div class="schedule"><svg><use href="#calendar"/></svg>Every Monday, 9 AM</div>
+              <strong>Weekly brief</strong>
+              <div class="task"><svg><use href="#check"/></svg>Read project notes</div>
+              <div class="task"><svg><use href="#check"/></svg>Flag open decisions</div>
+            </div>
+            <div class="tag"><svg><use href="#chat"/></svg>Brief ready in chat</div>
+          </div>
+        </a>
+        <a class="card reveal" href="#work/reporting" data-case="reporting">
+          <div class="card-copy">
+            <div class="micro">Arabic reporting</div>
+            <h3>KPI dashboard</h3>
+            <p>Managers review targets in Arabic. I verified 8,007 values during migration.</p>
+            <span class="read-link">Check a target <svg class="icon"><use href="#arrow"/></svg></span>
+          </div>
+          <div class="mini metrics" aria-hidden="true">
+            <div class="mini-sun"></div>
+            <div class="chart sheet" dir="rtl" lang="ar">
+              <strong>نسبة الإنجاز</strong>
+              <div class="chart-row"><div class="gauge"><b dir="ltr">84%</b></div><div class="figures">الطلبات المكتملة<b dir="ltr">84 / 100</b></div></div>
+              <div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="tag"><svg><use href="#download"/></svg>Export PDF</div>
+          </div>
+        </a>
+        <a class="card reveal" href="#work/inventory" data-case="inventory">
+          <div class="card-copy">
+            <div class="micro">Dealership inventory</div>
+            <h3>Dealer tools</h3>
+            <p>Restock an item and get a draft announcement in Arabic and English.</p>
+            <span class="read-link">See the drafts <svg class="icon"><use href="#arrow"/></svg></span>
+          </div>
+          <div class="mini inventory" aria-hidden="true">
+            <div class="mini-sun"></div>
+            <div class="stock sheet"><svg viewBox="0 0 110 92"><use href="#helmet"/></svg><div><strong>Road helmet</strong><span>+10 in stock</span></div></div>
+            <div class="copy-sheet sheet"><strong>Back in stock!</strong><b dir="rtl" lang="ar">متوفر من جديد!</b></div>
+            <div class="tag"><svg><use href="#check"/></svg>Review post</div>
+          </div>
+        </a>
+      </div>
+      <section id="showcase" aria-labelledby="show-title" class="showcase reveal">
+        <div class="gallery-layout">
+          <div class="gallery-copy">
+            <h2 id="show-title">On <em>screen.</em></h2>
+            <div class="filters" aria-label="Show a product">
+              <button data-album="reporting" data-label="Desktop" aria-pressed="true">Executive app</button>
+              <button data-album="mobile" aria-pressed="false">Mobile</button>
+              <button data-album="palspace" aria-pressed="false">Palspace</button>
+            </div>
+            <div class="gallery-text" aria-live="polite"></div>
+            <div class="gallery-controls"></div>
+          </div>
+          <button class="photo-mount" aria-label="Enlarge screenshot">
+            <span class="slide-image"></span>
+            <span class="photo-caption"><span></span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" stroke="currentColor" stroke-width="2" fill="none"/></svg></span>
+          </button>
+        </div>
+      </section>
+    </section>
+
+    <section id="about" class="wrap chapter" aria-labelledby="about-heading">
+      <div class="chapter-line micro"><span>02 / About</span><svg><use href="#spark"/></svg></div>
+      <div class="profile">
+        <div class="profile-copy reveal">
+          <h2 id="about-heading">About <em>me.</em></h2>
+          <p class="lead">The tenth person asking “Where’s my order?” is asking for the first time.</p>
+          <p>Maybe it’s a birthday gift and the party is tomorrow. By the time a teammate picks up the conversation, I want them to know why that date matters. Nobody should have to explain it twice.</p>
+          <p>That’s the kind of handoff I’m building at Replofy, here in Cairo.</p>
+          <details class="toolkit">
+            <summary>What I build with</summary>
+            <p><strong>AI and automation</strong>Python, Google ADK, MCP and knowledge retrieval.</p>
+            <p><strong>Web and desktop</strong>TypeScript, React, Next.js, Node.js, Arabic interfaces and Windows packaging.</p>
+            <p><strong>Data and infrastructure</strong>PostgreSQL, Supabase, Firestore, Cloud Run, Cloud Tasks, Docker and GitHub Actions.</p>
+          </details>
+          <a class="text-link" href="#contact">Tell me about your team <svg class="icon"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="personal reveal">
+          <button type="button" class="snapshot" aria-pressed="false" aria-label="Switch between my illustration and my LinkedIn photo">
+            <img class="sketch" src="./assets/off-duty.webp" loading="lazy" alt="Ibrahim in a football shirt, illustrated in ink">
+            <img class="headshot" src="./assets/ibrahim.jpg" width="400" height="400" loading="lazy" alt="Ibrahim Mustafa">
+            <span class="caption"><span>Off the clock</span><span>On the clock</span><svg class="icon"><use href="#flip"/></svg></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="chapter" aria-labelledby="journey-heading">
+      <div class="wrap">
+        <div class="chapter-line micro"><span>03 / Journey</span><svg><use href="#spark"/></svg></div>
+        <div class="journey-layout">
+          <div class="reveal">
+            <h2 id="journey-heading">My <em>journey.</em></h2>
+            <div role="tablist" aria-label="Milestones" aria-orientation="vertical" class="stops">
+              <button role="tab" aria-controls="notebook" aria-selected="true" id="stop0"><span class="micro">Jun 2024</span>Helping riders choose</button>
+              <button role="tab" aria-controls="notebook" aria-selected="false" tabindex="-1" id="stop1"><span class="micro">Apr 2026</span>A sale without Wi-Fi</button>
+              <button role="tab" aria-controls="notebook" aria-selected="false" tabindex="-1" id="stop2"><span class="micro">Oct 2026</span>Beyond the browser</button>
+              <button role="tab" aria-controls="notebook" aria-selected="false" tabindex="-1" id="stop3"><span class="micro">Dec 2026</span>Checking 8,007 values</button>
+              <button role="tab" aria-controls="notebook" aria-selected="false" tabindex="-1" id="stop4"><span class="micro">Today</span>Leading Replofy</button>
+            </div>
+          </div>
+          <div class="notebook reveal" id="notebook" role="tabpanel" aria-labelledby="stop0" tabindex="0">
+            <div class="note-paper">
+              <div class="note-copy" aria-live="polite"></div>
+              <div class="note-controls"><span class="micro"></span><button class="earlier" aria-label="Previous milestone"><svg class="icon"><use href="#arrow"/></svg></button><button class="later" aria-label="Next milestone"><svg class="icon"><use href="#arrow"/></svg></button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lab" class="wrap chapter" aria-labelledby="after-heading">
+      <div id="after-hours" class="chapter-line micro"><span>04 / Lab</span><svg><use href="#spark"/></svg></div>
+      <div class="chess-layout">
+        <div class="chess-copy reveal">
+          <h2 id="after-heading">Your <em>move.</em></h2>
+          <p class="lead">The question I keep coming back to after a chess game is “What did I miss?”</p>
+          <p>I built ChessHub Coach to turn missed moves into practice. Here’s one for you. Can you find checkmate in a single move?</p>
+          <a class="text-link" href="https://github.com/theaipro/chesshub-coach" target="_blank" rel="noopener">Explore ChessHub Coach <svg class="icon"><use href="#external"/></svg></a>
+        </div>
+        <div class="puzzle reveal">
+          <div class="instruction"><strong>Mate in one</strong><span class="micro">White to move</span></div>
+          <div class="chessboard" role="group" aria-label="Choose a destination for the white rook on a1. The black king is on g8, behind pawns on f7, g7 and h7."></div>
+          <div class="answer-row"><span role="status" class="feedback">Where should the rook land?</span><button type="button" class="hint">Hint</button></div>
+        </div>
+      </div>
+      <details class="more-work">
+        <summary>Four more projects on GitHub</summary>
+        <div class="lab-list">
+        <a href="https://github.com/ibrofk/replofy-os" target="_blank" rel="noopener"><span class="micro">01</span><strong>Replofy OS</strong><span>A self-hosted workspace for planning and tasks.</span><svg class="icon"><use href="#external"/></svg></a>
+        <a href="https://github.com/ibrofk/ai-metadata-cleaner" target="_blank" rel="noopener"><span class="micro">02</span><strong>AI Metadata Cleaner</strong><span>Inspect and remove image metadata locally.</span><svg class="icon"><use href="#external"/></svg></a>
+        <a href="https://github.com/ibrofk/youtube-transcript-api" target="_blank" rel="noopener"><span class="micro">03</span><strong>YouTube Transcript API</strong><span>Extract video transcripts through a TypeScript API.</span><svg class="icon"><use href="#external"/></svg></a>
+        <a href="https://github.com/theaipro/ai-film-finder" target="_blank" rel="noopener"><span class="micro">04</span><strong>AI Film Finder</strong><span>A movie discovery prototype using Gemini.</span><svg class="icon"><use href="#external"/></svg></a>
+        </div>
+      </details>
+    </section>
+  </main>
+  <main id="reader" hidden></main>
+  <template id="photos">
+    <span data-album="reporting" data-title="Executive app" data-caption="Quarterly performance" data-text="Which targets did we hit this quarter? The dashboard shows results by department using sample data.">
+      <img src="./assets/executive-analysis.png" alt="Arabic analytics dashboard with quarterly bars, a breakdown of 48 sample indicators and a department filter">
+    </span>
+    <span data-album="reporting" data-title="Executive app" data-caption="The indicator board" data-text="Reviewers can spot what’s behind schedule and open the record. This board uses sample data.">
+      <img src="./assets/executive-board.png" alt="Right-to-left executive dashboard with sample indicators grouped by status">
+    </span>
+    <span data-album="mobile" class="phones" data-title="Executive app · Mobile" data-caption="A quarter at a glance" data-text="I put the headline figure first. A tap reveals the breakdown by target or department. These are sample results.">
+      <img src="./assets/phone-overview.png" alt="Executive phone dashboard showing a quarterly summary in Arabic">
+      <img src="./assets/phone-analysis.png" alt="Mobile analysis with a breakdown of 48 sample indicators">
+      <img src="./assets/phone-departments.png" alt="Executive app department comparison on a phone">
+    </span>
+    <span data-album="mobile" class="phones phone-pair" data-title="Executive app · Mobile" data-caption="From indicator to report" data-text="Find an indicator, check its progress and share the report from a phone. The figures here are examples.">
+      <img src="./assets/phone-indicators.png" alt="Searchable list of indicators in Arabic on a phone">
+      <img src="./assets/phone-reports.png" alt="Arabic report and export choices on a phone">
+    </span>
+    <span data-album="palspace" class="pals" data-title="Palspace" data-caption="Meet the Pals" data-text="Look closely at the ribbon logo. Each fold becomes a character you’ll meet in the workspace.">
+      <img src="./assets/palspace-logo.webp" alt="Palspace ribbon wordmark">
+      <img src="./assets/palspace-pals.webp" alt="Blue, red, pink and yellow paper characters from the Palspace brand kit">
+    </span>
+    <span data-album="palspace" data-title="Palspace" data-caption="Inside the workspace" data-text="The Palsboard brings your AI teammates, their conversations and their upcoming tasks together.">
+      <img src="./assets/palspace-board.webp" alt="Palspace Palsboard with an overview of chat, tasks, the library and the team">
+    </span>
+    <span data-album="palspace" data-title="Palspace" data-caption="The Palspace homepage" data-text="The same paper characters introduce the team on the homepage.">
+      <img src="./assets/palspace-home.webp" alt="Palspace homepage with colorful mascots surrounding a workspace window">
+    </span>
+  </template>
+  <dialog class="viewer" aria-label="Product gallery">
+    <div class="viewer-head"><b></b><div><button class="magnify" aria-pressed="false">Zoom in</button><button class="dismiss" aria-label="Close gallery"><svg viewBox="0 0 24 24" class="icon"><path d="M5 5l14 14M5 19 19 5" stroke="currentColor" stroke-width="2"/></svg></button></div></div>
+    <div class="magnified"><div class="slide-image"></div></div>
+    <div class="viewer-base"><span aria-live="polite"></span><div class="gallery-controls"></div></div>
+  </dialog>
+
+  <footer id="contact">
+    <div class="wrap">
+      <div class="chapter-line micro"><span>05 / Contact</span><svg><use href="#spark"/></svg></div>
+      <div class="outro reveal">
+        <p>What’s taking too much of your team’s time?</p>
+        <h2><a href="https://www.linkedin.com/in/ibrofk/" target="_blank" rel="noopener" aria-label="Let's talk on LinkedIn">Let’s <em>talk</em><svg class="icon"><use href="#external"/></svg></a></h2>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/ibrofk/" class="text-link" target="_blank" rel="noopener">Message me on LinkedIn <svg class="icon"><use href="#external"/></svg></a>
+          <a href="https://github.com/ibrofk" class="text-link" target="_blank" rel="noopener">GitHub <svg class="icon"><use href="#external"/></svg></a>
+          <a href="https://github.com/theaipro" class="text-link" target="_blank" rel="noopener">@theaipro <svg class="icon"><use href="#external"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="skyline" aria-hidden="true"><div class="city">
+      <div class="sky"><div class="sun"></div></div>
+      <img src="./assets/cairo.webp" width="2172" height="724" loading="lazy" alt="">
+      <canvas class="birds"></canvas>
+    </div></div>
+    <div class="wrap credits micro"><span>© 2026 Ibrahim Mustafa</span><a href="#home">Back to top <svg class="icon up"><use href="#arrow"/></svg></a></div>
+  </footer>
+
+
+</body>
+</html>
